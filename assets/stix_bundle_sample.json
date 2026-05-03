@@ -1,0 +1,66 @@
+{
+    "type": "bundle",
+    "id": "bundle--35addfd2-6a70-4312-b8cd-fe965823bc6e",
+    "objects": [
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--918191f2-1970-4dcc-9804-f4359eda4237",
+            "created": "2026-05-03T08:54:35.224261Z",
+            "modified": "2026-05-03T08:54:35.224261Z",
+            "name": "ransomware",
+            "is_family": false
+        },
+        {
+            "type": "malware",
+            "spec_version": "2.1",
+            "id": "malware--cd8888f4-8af6-4892-9ee5-0d0db178c332",
+            "created": "2026-05-03T08:54:35.224593Z",
+            "modified": "2026-05-03T08:54:35.224593Z",
+            "name": "virus",
+            "is_family": false
+        },
+        {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--2a6cac2f-95e4-4bff-b190-3385bb135424",
+            "created": "2026-05-03T08:54:35.224879Z",
+            "modified": "2026-05-03T08:54:35.224879Z",
+            "name": "phishing"
+        },
+        {
+            "type": "threat-actor",
+            "spec_version": "2.1",
+            "id": "threat-actor--ce2cfbdf-7a27-457f-9c9d-633f581863e7",
+            "created": "2026-05-03T08:54:35.225252Z",
+            "modified": "2026-05-03T08:54:35.225252Z",
+            "name": "apt"
+        },
+        {
+            "type": "threat-actor",
+            "spec_version": "2.1",
+            "id": "threat-actor--c92ad995-d57b-4c1b-a290-e781566b3c85",
+            "created": "2026-05-03T08:54:35.225486Z",
+            "modified": "2026-05-03T08:54:35.225486Z",
+            "name": "group"
+        },
+        {
+            "type": "threat-actor",
+            "spec_version": "2.1",
+            "id": "threat-actor--42f7802c-65f9-4aef-82a8-f312bd17094b",
+            "created": "2026-05-03T08:54:35.225665Z",
+            "modified": "2026-05-03T08:54:35.225665Z",
+            "name": "team"
+        },
+        {
+            "type": "relationship",
+            "spec_version": "2.1",
+            "id": "relationship--449d5d22-d941-458c-b234-6d2165466f62",
+            "created": "2026-05-03T08:54:42.271156Z",
+            "modified": "2026-05-03T08:54:42.271156Z",
+            "relationship_type": "uses",
+            "source_ref": "malware--918191f2-1970-4dcc-9804-f4359eda4237",
+            "target_ref": "malware--cd8888f4-8af6-4892-9ee5-0d0db178c332"
+        }
+    ]
+}

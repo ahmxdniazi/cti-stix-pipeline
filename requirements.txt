@@ -1,0 +1,19 @@
+# CTI-STIX Pipeline — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# PDF processing
+PyMuPDF>=1.23.0          # fitz — fast, reliable PDF text extraction
+pdfplumber>=0.10.0       # Alternative PDF extractor (used in notebook)
+
+# STIX 2.1 standard
+stix2>=3.0.2             # Core STIX 2.1 object library
+
+# LLM integration (Phase 3 — optional)
+openai>=1.30.0           # GPT-4o-mini entity extraction
+
+# Notebook / Colab support
+ipykernel>=6.0.0         # Jupyter kernel
+notebook>=7.0.0          # Jupyter notebook server
+
+# Utilities
+python-dotenv>=1.0.0     # Load .env API keys locally
