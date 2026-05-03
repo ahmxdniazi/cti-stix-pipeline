@@ -298,7 +298,7 @@ cti-stix-pipeline/
       <strong>Muhammad Ahmad</strong><br/>
       Roll # 25I-7705<br/>
       FAST-NUCES<br/>
-      <a href="https://github.com/muhammadahmad">GitHub</a>
+      <a href="https://github.com/ahmxdniazi">GitHub</a>
     </td>
   </tr>
 </table>
